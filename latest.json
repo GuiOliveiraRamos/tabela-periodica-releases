@@ -1,8 +1,8 @@
 {
-  "versao": "1.0.6",
-  "arquivo": "tabela-periodica_1.0.6_arm64.deb",
-  "sha256": "44300be9636fcb3a947d468d46813e3c5ab29a5bdd1c2ae9301041151d9fe6ba",
-  "backend": "2cd4cce",
-  "frontend": "dc77d59",
-  "data": "2026-11-27T21:52:55.226Z"
+  "versao": "1.0.7",
+  "arquivo": "tabela-periodica_1.0.7_arm64.deb",
+  "sha256": "5dde746e0a86290dc334e29ea0bf08889f5e4bf45665e1df1da8a7705424c9bb",
+  "backend": "f209a6d",
+  "frontend": "496e55e",
+  "data": "2026-11-28T16:39:28.183Z"
 }
